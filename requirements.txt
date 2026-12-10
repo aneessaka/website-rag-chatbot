@@ -1,0 +1,16 @@
+# --- core RAG stack -------------------------------------------------------
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+sentence-transformers>=3.0.0      # all-MiniLM-L6-v2, runs locally, free
+chromadb>=0.5.0                   # persistent vector store
+openai>=1.40.0                    # OpenAI-compatible generation client
+tiktoken>=0.7.0                   # accurate 500/50 token chunking
+python-dotenv>=1.0.0
+
+# --- chat UI --------------------------------------------------------------
+streamlit>=1.36.0
+
+# --- optional: JSON API mode (python rag_chatbot.py api) ------------------
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
